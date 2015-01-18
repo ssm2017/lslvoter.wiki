@@ -1,5 +1,5 @@
 Bienvenue dans lslvoter!
 
-[[Owner doc|owner-doc-fr]]
+[[Doc du owner|owner-doc-fr]]
 
-[[Voter doc|voter-doc-fr]]
+[[Doc du votant|voter-doc-fr]]
